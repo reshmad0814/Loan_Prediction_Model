@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+imblearn
+ipykernel
+scipy
+flaml
+flaml[automl]
+mlflow
+matplotlib
+seaborn
+chandan-aiops
